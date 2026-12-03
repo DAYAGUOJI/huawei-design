@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="assets/favicon.svg"><title>设计工作流评估 · 拾字</title>
+<style>body{max-width:1050px;margin:60px auto;padding:0 24px;font:16px/1.8 system-ui;color:#24372e;background:#f7f5ef}h1{font-size:40px;line-height:1.3}h2{margin-top:42px}a{color:#245744}table{border-collapse:collapse;width:100%}th,td{padding:14px;border-bottom:1px solid #d7ddd3;text-align:left;vertical-align:top}small{color:#58665d}.status{display:inline-block;padding:5px 18px;background:#dce8c9;border-radius:99px}code{font-size:13px}li{margin:8px 0}</style>
+<p><a href="index.html">← 项目总览</a> / 00 · 工作流前置评估 / 2026.12.03</p><h1>先验证方法，<br>再开展设计。</h1>
+<p class="status">方法覆盖评估：通过</p><p>评估人：Codex。此结论允许开展可评审的概念设计、公开资料研究和交互原型，不等同于用户研究验证、模型可行性通过、设计负责人签核或上线批准。</p>
+<h2>1. 已完成的准备</h2><p>完整克隆 Owl-Listener 的五个技能集合，保留各自 .git、历史和 MIT 许可证。实际规范源包含 <strong>275 个技能</strong>，AI 集合的 Claude/Gemini 生成副本不重复计数。上游 README 标称 273，实际数量以固定提交的文件清单为准。</p>
+<table><tr><th>集合</th><th>规范技能数</th><th>本项目用途</th></tr><tr><td><a href="vendor/designer-skills/README.md">designer-skills</a></td><td>111</td><td>研究、策略、UI、交互、测试、交付</td></tr><tr><td><a href="vendor/ai-design-skills/README.md">ai-design-skills</a></td><td>44</td><td>识别不确定性、来源透明、纠错与人机控制</td></tr><tr><td><a href="vendor/ux-pgm-skills/README.md">ux-pgm-skills</a></td><td>30</td><td>范围、依赖、交付与决策记录</td></tr><tr><td><a href="vendor/design-leadership-skills/README.md">design-leadership-skills</a></td><td>32</td><td>保留完整集合；当前无需团队管理流程</td></tr><tr><td><a href="vendor/inclusive-design-skills/README.md">inclusive-design-skills</a></td><td>58</td><td>大字、触控、读屏、动效与替代操作</td></tr></table>
+<p><a href="research/skills-lock.json">版本、许可证、原始路径与全部技能清单</a> · <code>python scripts/audit-skills.py</code> 可重新核验。只在项目中引用技能，未写入全局技能目录。</p>
+<h2>2. 为什么选择它</h2><table><tr><th>候选</th><th>判断</th></tr><tr><td><a href="https://github.com/Owl-Listener/designer-skills">Designer Skills Pack</a></td><td>采用。任务级方法和交付链条齐全，适合从场景到交付的完整项目。</td></tr><tr><td><a href="https://github.com/vdigitaldesign/design-agent-skills">Design Agent Skills</a></td><td>对设计决策和交付契约更集中；本次优先使用研究与交互覆盖更广的集合。</td></tr><tr><td><a href="https://github.com/gabros20/design-skill">Design Skill</a></td><td>紧凑的数字产品设计路由与参考集；可替代，但本次希望保留可逐项追溯的研究和策略方法。</td></tr></table>
+<h2>3. 本项目采用的流程</h2><table><tr><th>阶段</th><th>技能依据</th><th>产物与通过条件</th></tr>
+<tr><td>G0 方法评估</td><td>design-review-process</td><td>技能来源真实、版本固定、覆盖全链路。已通过。</td></tr>
+<tr><td>G1 场景与归类</td><td>design-brief / jobs-to-be-done / journey-map</td><td>解释“谁、何时、为何需要”，归入用户指定的“日常审美与瞬间”。未提供分类原文，保留映射待核对。</td></tr>
+<tr><td>G2 竞品与机会</td><td>competitive-analysis / opportunity-framework</td><td>直接与邻近参考分开；每项事实可追溯到官方来源；未实测项明确标注。</td></tr>
+<tr><td>G3 概念与交互</td><td>information-architecture / state-machine / transparency-patterns</td><td>比较至少三个方向；覆盖触发、识别、截取、拼句、替换、来源、保存和失败恢复。</td></tr>
+<tr><td>G4 视觉与原型</td><td>layout-grid / design-token / component-spec</td><td>可操作的移动端概念原型，视觉规则与素材来源清楚；不将模拟识别描述为真实能力。</td></tr>
+<tr><td>G5 评审与交付</td><td>handoff-spec / presentation-deck / usability-test-plan</td><td>评审展示、开发说明、验收项目和真实用户测试计划齐全；验证状态逐项记录。</td></tr></table>
+<h2>4. 为这个创意补上的要求</h2><ul><li><strong>辨形而非单纯 OCR：</strong>甜甜圈的轮廓对应 O，不能用识别照片上现成文字替代。</li><li><strong>记忆可追溯：</strong>每个字母能回看原照片；截取不是破坏原图。</li><li><strong>可读性和个人性同时检查：</strong>既要读成句子，也要看得出生活物体。</li><li><strong>不强行凑齐：</strong>按实际候选库存推荐短句；缺字时换句、换照片、继续收集，普通字体补位需用户主动选择且清楚标记。</li><li><strong>研究诚实：</strong>当前没有访谈、真实相册样本和模型评测；角色、情绪与需求是待验证假设，公开竞品资料不替代用户研究。</li><li><strong>分类与平台诚实：</strong>仅确定“日常审美与瞬间”；工作目录名不能证明平台规格，原型不冒充华为官方设计系统。</li></ul>
+<h2>5. 继续执行的边界</h2><p>基于用户已授权的完整设计项目，继续制作概念提案与本地原型。平台设计系统、现有分类定义、相册真实素材、端侧算力和用户研究数据缺失，不妨碍概念探索；正式上线与效果结论必须在后续真实研究和工程验证后更新。</p>
+</html>

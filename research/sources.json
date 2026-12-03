@@ -1,0 +1,12 @@
+{
+  "accessed": "2026-12-03",
+  "method": "官方公开资料桌面研究；未登录、未进行设备实测或计时",
+  "sources": [
+    {"id":"S1","name":"Alphabet Photography UK — Letter Photos","url":"https://www.alphabetphotography.co.uk/alphabet_letters.aspx","observed":"在自然环境中寻找形似英文字母的物体照片，提供字母选择与拼词入口。","inference":"说明物体形态拼字已有成熟创作范式；本项目可探索个人相册自动发现。","limit":"没有测试购买或制作全流程；不能据此判断自动识别能力。"},
+    {"id":"S2","name":"Apple — Personalize your memory movies","url":"https://support.apple.com/en-mt/guide/iphone/iph1a5832438/ios","observed":"回忆影片允许添加、移除和查找照片。","inference":"自动整理后保留编辑权，适合作为相册创作的控制模式。","limit":"不是物体形似字母识别的证据；地区与系统版本体验可能不同。"},
+    {"id":"S3","name":"Apple — Lift a subject from the photo or video background","url":"https://support.apple.com/en-hk/guide/iphone/iphfe4809658/ios","observed":"可以从照片或视频帧中分离主体并复制、分享或添加贴纸。","inference":"主体提取可以作为操作心智参考；形似字母的局部结构可能不等于完整主体。","limit":"不证明任意局部轮廓都能精确分割；未实测。"},
+    {"id":"S4","name":"Google Photos — Make creations","url":"https://support.google.com/photos/answer/6128862?co=GENIE.Platform%3DAndroid&hl=en","observed":"Create 提供拼贴等工具；拼贴可以先选照片或先选模板，并支持编辑、替换、调整大小和保存分享。","inference":"双入口适合“节日先行”和“照片先行”；主操作应尽早展示可编辑结果。","limit":"不是本项目字母识别的直接竞品；本报告不比较速度或实际完成步数。"},
+    {"id":"S5","name":"Canva Design School — Exploring the Element Library","url":"https://www.canva.com/design-school/resources/using-and-editing-elements/","observed":"提供把照片或视频拖入框架的工作方式。","inference":"照片框架是可参考的排版操作，但不能替代物体轮廓辨形。","limit":"本页不直接证明自然物体字母识别功能。"},
+    {"id":"S6","name":"QRdy Frames — Text to Frames","url":"https://qrdyframes.qrdyai.com/text-to-frames","observed":"输入词语并选择字体，字母轮廓可作为照片框架。","inference":"应区分“照片填进字形”与“物体本身像字母”；两者的个人记忆体验值得比较。","limit":"第三方 Canva 应用开发者的官方说明，不代表 Canva 原生能力；未进行付费功能测试。"}
+  ]
+}

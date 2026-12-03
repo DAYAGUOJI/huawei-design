@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-03",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+  "checks": [
+    "首次进入解释用途并选择示例范围",
+    "圣诞祝福包含14个物体字母",
+    "逐字详情包含来源示意",
+    "新年祝福包含12个物体字母",
+    "切换主题后保留该主题的字母调整",
+    "大字母编辑入口全部达到48×48 CSS px",
+    "大按钮可进入同一字母详情",
+    "草稿写入并可从我的作品找回",
+    "缺字时阻止不完整成品保存",
+    "缺字可换为完整的LOVE短句",
+    "补入示例候选后缺字状态解除",
+    "保存失败持续显示并保留编辑",
+    "空结果提供明确的恢复入口",
+    "发现失败后可重试回到编辑",
+    "未授权状态允许暂不使用",
+    "圣诞快乐生成正确命名的PNG文件",
+    "新年快乐生成正确命名的PNG文件",
+    "日常心意生成正确命名的PNG文件",
+    "原型320px宽度无页面横向溢出",
+    "原型375px宽度无页面横向溢出",
+    "原型390px宽度无页面横向溢出",
+    "原型768px宽度无页面横向溢出",
+    "原型1440px宽度无页面横向溢出",
+    "项目提案320px宽度无页面横向溢出",
+    "项目提案390px宽度无页面横向溢出",
+    "项目提案1440px宽度无页面横向溢出",
+    "浏览器未出现JavaScript运行错误"
+  ],
+  "downloads": [
+    "shizi-merry-christmas.png",
+    "shizi-happy-new-year.png",
+    "shizi-love.png"
+  ],
+  "errors": [],
+  "artifactChecks": {
+    "localLinks": "passed",
+    "pngSize": "1440x1800",
+    "proposalPDFPages": 9,
+    "visualInspection": [
+      "desktop.png",
+      "mobile.png",
+      "shizi-merry-christmas.png",
+      "pdf-cover.png"
+    ]
+  }
+}

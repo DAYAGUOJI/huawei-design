@@ -1,0 +1,12 @@
+{
+  "name": "拾字",
+  "englishName": "Letters in Life",
+  "version": "0.1.0-concept",
+  "date": "2026-12-03",
+  "category": {"name":"日常审美与瞬间","source":"用户明确指定","definitionVerified":false,"proposedTags":["生活辨形","相册再发现","个人化祝福"]},
+  "platform": {"type":"移动端系统相册功能概念","designSystem":"独立概念视觉；尚未映射平台官方组件"},
+  "status": {"workflowCoverage":"passed","deskResearch":"complete","conceptDesign":"reviewable","userResearch":"not_conducted","modelEvaluation":"not_conducted","productionImplementation":"not_in_scope"},
+  "deliverables": ["workflow-review.html","index.html","prototype.html","spec.html","research/sources.json","research/skills-lock.json","design/tokens.json"],
+  "coreFlow": ["相册发现入口","选择照片范围","发现形似字母的局部","截取并保留来源","根据字母库存推荐祝福","逐字替换与查看来源","导出成品"],
+  "principles": ["先看见生活，再读出字母","生成结果始终可以修改","缺少的字母如实展示","原图和原始记忆可以找回"]
+}

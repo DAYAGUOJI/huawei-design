@@ -1,0 +1,30 @@
+{
+  "asset": "found-alphabet.png",
+  "origin": "AI generated concept imagery",
+  "tool": "built-in image_gen",
+  "date": "2026-12-03",
+  "prompt": "Use case: photorealistic-natural. Asset type: a transparent PNG contact sheet sprite atlas for an album concept prototype called found alphabet. Create one perfectly aligned 4 by 4 regular square grid of SIXTEEN separate photorealistic found-object cutouts, one centered in each equal cell, ample transparent padding around each object; every cell fully transparent behind its object. NO grid lines, NO labels, NO printed typography, NO writing, NO watermarks. Each object organically resembles an uppercase Latin letter through its actual physical silhouette, without being shaped typography filled with a photo. Read in row order: M E R Y / C H I S / T A P N / W O L V. M: two peaked weathered terracotta roof ridges with clear M silhouette; E: small weathered wooden three-rung side bracket silhouette E; R: weathered iron railing component shaped R with upper loop and diagonal leg; Y: natural forked branch; C: open curved orange peel; H: two short driftwood posts connected by a horizontal stick; I: a tall ivory candle with tiny flame; S: loosely curved red cord with S silhouette; T: vertical twig with broad horizontal twig on top; A: rustic wooden ladder in A profile; P: old pipe with one loop at top and long vertical left stem; N: weathered wood diagonal truss silhouette N; W: zigzag folded green leaf with W outline; O: a round golden glazed doughnut with a distinct hole viewed from above; L: a dark metal right-angle bracket; V: two softly green narrow leaves connected at bottom V shape. Natural light, tangible texture, warm everyday memory, photographic realism. Preserve the letter order and perfectly equal 4x4 cell positions. Objects occupy about 72 percent of each cell. This is illustrative synthetic demo imagery, not a real user's photographs.",
+  "atlas": {
+    "columns": 4,
+    "rows": 4,
+    "letters": [
+      "M",
+      "E",
+      "R",
+      "Y",
+      "C",
+      "H",
+      "I",
+      "S",
+      "T",
+      "A",
+      "P",
+      "N",
+      "W",
+      "O",
+      "L",
+      "V"
+    ]
+  },
+  "usage": "概念方案中的物体截取示意；不是用户照片，不构成算法识别效果或自然物体可得性的证据。部分形状带有摆拍感，后续需用真实、未摆拍照片验证。"
+}

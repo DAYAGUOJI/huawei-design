@@ -1,0 +1,15 @@
+[submodule "vendor/designer-skills"]
+	path = vendor/designer-skills
+	url = https://github.com/Owl-Listener/designer-skills.git
+[submodule "vendor/ai-design-skills"]
+	path = vendor/ai-design-skills
+	url = https://github.com/Owl-Listener/ai-design-skills.git
+[submodule "vendor/ux-pgm-skills"]
+	path = vendor/ux-pgm-skills
+	url = https://github.com/Owl-Listener/ux-pgm-skills.git
+[submodule "vendor/design-leadership-skills"]
+	path = vendor/design-leadership-skills
+	url = https://github.com/Owl-Listener/design-leadership-skills.git
+[submodule "vendor/inclusive-design-skills"]
+	path = vendor/inclusive-design-skills
+	url = https://github.com/Owl-Listener/inclusive-design-skills.git
